@@ -1,0 +1,299 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.d-flex-between{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.heading {
+    background-color: white;
+    padding: 12px 20px; 
+}
+
+
+.container {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    
+    /* Добавляем Flexbox для реализации "Justify: space-between" */
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Выравнивание по вертикали */
+    
+    /* Устанавливаем вертикальный паддинг из Figma */
+    padding-top: 12px;
+    padding-bottom: 12px;
+    
+    /* Боковые паддинги (120px) нам здесь уже не нужны, 
+       их заменяет max-width и auto-margin, кроме случая, 
+       когда экран шире 1200px + 240px. */
+}
+.logo-img{
+    width: 47px;
+    height: 57px;
+}
+
+.nav-menu{
+    display: flex;
+    gap: 12px;
+}
+
+.nav-pages{
+    color: #232962;
+    font-size: 20px;
+    text-decoration: none;
+
+
+
+
+
+
+    font-family: 'Poppins', sans-serif; 
+  
+  /* Regular (Обычный) соответствует 400 */
+  font-weight: 400; 
+  
+  /* Размер шрифта */
+  font-size: 20px; 
+  
+  /* Высота строки */
+  line-height: 28px; 
+  
+  /* Межбуквенный интервал */
+  letter-spacing: 0; 
+  
+  /* Горизонтальное выравнивание */
+  text-align: center;
+}
+.active{
+   /* font-weight: 600; */
+   font-family: 'Poppins', sans-serif; 
+  
+  /* SemiBold обычно соответствует 600 */
+  font-weight: 600; 
+  
+  /* Размер шрифта */
+  font-size: 20px; 
+  
+  /* Высота строки */
+  line-height: 28px; 
+  
+  /* Межбуквенный интервал */
+  letter-spacing: 0; 
+  
+  /* Горизонтальное выравнивание */
+  text-align: center;
+}
+.nav-btns{
+    display: flex;
+    gap: 16px;
+}
+.enter-btn{
+    display: flex; /* Flow: Horizontal */
+    gap: 10px;      /* Gap: 10px между иконкой и текстом */
+    padding: 10px 16px; /* Top: 10px, Right: 16px, Bottom: 10px, Left: 16px */
+    border-radius: 5px; /* Radius: 5px */
+    
+    /* Дополнительные стили кнопки */
+    align-items: center; /* Выравнивание иконки и текста по центру вертикали */
+    justify-content: center;
+    cursor: pointer;
+    border: none; 
+    
+    /* Стили оформления (цвет, фон) */
+    /* background-color: #007bff; */
+    background-color: white;
+    color: #3C94F8;
+}
+.enter-btn-2{
+    display: flex; /* Flow: Horizontal */
+    gap: 10px;      /* Gap: 10px между иконкой и текстом */
+    padding: 10px 16px; /* Top: 10px, Right: 16px, Bottom: 10px, Left: 16px */
+    border-radius: 5px; /* Radius: 5px */
+    
+    /* Дополнительные стили кнопки */
+    align-items: center; /* Выравнивание иконки и текста по центру вертикали */
+    justify-content: center;
+    cursor: pointer;
+    border: none; 
+    
+    /* Стили оформления (цвет, фон) */
+    /* background-color: #007bff; */
+    background-color: white;
+    color: #3C94F8;
+    border: 1px solid #3C94F8;
+}
+.enter-txt{
+    font-family: 'Poppins', sans-serif; 
+  
+  /* Medium соответствует 500 */
+  font-weight: 500; 
+  
+  /* Размер шрифта */
+  font-size: 16px; 
+  
+  /* Высота строки */
+  line-height: 24px; 
+  
+  /* Межбуквенный интервал */
+  letter-spacing: 0; 
+  
+  /* Горизонтальное выравнивание */
+  text-align: center;
+}
+
+/* Обычный стиль кнопки у вас уже есть, просто добавьте этот класс ниже */
+.hidden-btn {
+    display: none;
+}
+
+
+
+.enter-txt {
+    color: #3C94F8; /* Укажите нужный вам цвет */
+    text-decoration: none; /* Убирает подчеркивание */
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- СТИЛИ ДЛЯ ДЕСКТОПА (Экраны больше 768px) --- */
+.desktop-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Скрываем мобильную версию на компьютере */
+.mobile-view {
+  display: none;
+}
+
+
+
+.desktop-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  
+  /* Прячем десктоп совсем */
+  .desktop-view {
+    display: none !important;
+  }
+
+  /* Показываем мобильную строку как на вашем скриншоте */
+  .mobile-view {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .left-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+}
+
+
+
+
+
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btns {
+  display: flex;
+  gap: 10px;
+}
+
+/* --- СТИЛИ ДЛЯ МОБИЛОК (Экраны 768px и меньше) --- */
+@media (max-width: 768px) {
+  
+  /* 1. ПОЛНОСТЬЮ прячем десктопное меню и кнопки */
+  .desktop-view {
+    display: none !important;
+  }
+
+  /* 2. ПОКАЗЫВАЕМ мобильную версию */
+  .mobile-view {
+    display: flex;
+    justify-content: space-between; /* Бургер+Лого влево, Профиль вправо */
+    align-items: center;
+    width: 100%;
+  }
+
+  .left-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .logo-img{
+    width: 40px;
+    height: 49px;
+  }
+  .icon-img {
+    height: 32px;
+  }
+
+  /* .logo-img {
+    height: 35px;
+  } */
+
+  .user-icon {
+    height: 32px;
+  }
+}

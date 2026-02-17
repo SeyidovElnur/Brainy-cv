@@ -1,0 +1,308 @@
+.skills-info{
+    display: flex;
+    justify-content: space-between;
+}
+.info-icon-btn{
+    display: flex;
+    justify-content: flex-end;
+    /* margin-right: 350px; */
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.skills-header-row {
+    display: flex;
+    justify-content: space-between; /* Расталкивает элементы по краям */
+    align-items: flex-start;        /* Выравнивает по верхней линии */
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.left-title {
+    max-width: 60%; /* Чтобы текст не налезал на иконку */
+}
+
+.left-title h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px; /* Настройте под макет */
+    color: #2D3748;
+}
+
+.left-title p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+/* Стили для правой части с иконкой */
+.right-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-right: 106px;
+}
+
+.info-icon-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #007bff; /* Цвет текста "Məsləhət" */
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.info-icon {
+    width: 18px;
+    height: 18px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Контейнер для иконки и тултипа должен иметь relative */
+.right-info {
+    position: relative; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Выравниваем по правому краю */
+}
+
+.info-icon-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #007bff;
+    cursor: pointer;
+    user-select: none; /* Чтобы текст не выделялся при клике */
+}
+
+/* Стили самого всплывающего окна */
+.info-tooltip {
+    position: absolute;
+    top: 30px; /* Появляется чуть ниже иконки */
+    left: 0px;
+    width: 280px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Мягкая тень */
+    border: 1px solid #e2e8f0;
+    z-index: 100;
+}
+
+.info-tooltip p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #232962;
+    line-height: 140%;
+}
+
+
+
+
+
+.skills-move-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 110px;
+}
+
+.skills-search{
+    display: flex;
+    gap: 110px;
+    align-items: flex-start;
+    justify-content: center;
+    margin-bottom: 300px;
+
+}
+
+.search-group input{
+    width: 442px;
+    height: 60px;
+    border: 1px solid #232962;
+    border-radius: 5px;
+
+
+
+padding-left: 10px; 
+    
+    /* Важно: если используете фиксированную ширину, добавьте box-sizing */
+    /* box-sizing: border-box;  */
+    
+    font-size: 16px; /* Размер шрифта для вводимого текста */
+    color: #232962;
+
+
+
+}
+
+
+.search-group ::placeholder{
+    color: #232962;
+    font-size: 16px;
+    font-weight: 400;
+    padding-left: 0px;
+    line-height: 140%;
+}
+
+
+
+
+
+
+
+.input-wrapper {
+    position: relative;
+    width: 442px; /* Ваша ширина из кода */
+}
+
+.search-group input {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #232962;
+    border-radius: 5px;
+    
+    /* Отступ слева для текста */
+    padding-left: 20px; 
+    /* Отступ справа, чтобы текст не печатался поверх лупы */
+    padding-right: 50px; 
+    
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #232962;
+    outline: none;
+    margin-top: 24px;
+}
+
+.search-icon-right {
+    position: absolute;
+    /* Прижимаем к правому краю */
+    right: 20px; 
+    top: 65%;
+    transform: translateY(-50%);
+    width: 24px; /* Размер лупы как на скрине */
+    height: 24px;
+    pointer-events: none; /* Клик проходит в инпут */
+}
+
+.search-group input::placeholder {
+    color: #232962;
+    opacity: 0.8;
+}
+
+.skills-about {
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.skills-about label {
+    width: 300px; 
+    color: #232962;
+    padding-bottom: 4px;
+    
+}
+.skills-about input{
+width: 484px;
+height: 209px;
+border: 1px solid #232962;
+border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    /* 1. Скрываем картинку-степпер */
+    .skills-move-img {
+        display: none;
+    }
+
+    /* 2. Адаптируем заголовок и кнопку "Məsləhət" */
+    .skills-header-row {
+        flex-direction: column; /* Текст и иконка в стек */
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .left-title {
+        max-width: 100%;
+    }
+
+    .right-info {
+        display: none;
+    }
+
+    .info-tooltip {
+        width: calc(100vw - 40px); /* Тултип на всю ширину экрана */
+        left: 0;
+        top: 40px;
+    }
+
+    /* 3. Перестраиваем поиск и текстовое поле из ряда в колонку */
+    .skills-search {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px; /* Расстояние между блоками */
+        padding: 0 20px;
+        margin-bottom: 50px; /* Уменьшаем гигантский отступ 300px */
+    }
+
+    /* Адаптируем обертку поиска */
+    .input-wrapper, 
+    .search-group, 
+    .skills-input, 
+    .skills-about {
+        width: 100%;
+    }
+
+    /* Поле поиска */
+    .search-group input {
+        width: 100%;
+        height: 50px; /* Чуть компактнее для мобильных */
+    }
+
+    /* Большое поле "Əlavə qeydlər" */
+    .skills-about input {
+        width: 100%;
+        height: 150px; /* Уменьшаем высоту, чтобы не занимало весь экран */
+    }
+
+    .skills-about label {
+        width: 100%;
+        font-size: 14px;
+    }
+}

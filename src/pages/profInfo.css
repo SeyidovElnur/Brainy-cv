@@ -1,0 +1,111 @@
+.profInfo-page {
+   font-family: 'Poppins', sans-serif;
+    
+}
+
+
+.profInfo-container {
+    max-width: 1440px; 
+    margin: 0 auto;
+}
+
+
+
+.profInfo-move-txt {
+padding: 56px;
+}
+.profInfo-move-txt h2 {
+font-weight: 500;
+font-size: 36px;
+color: #232962;
+line-height: 44px;
+}
+.profInfo-move-txt p {
+font-weight: 400;
+font-size: 16px;
+color: #232962;
+/* line-height: 24%; */
+padding-top: 21px;
+}
+
+
+.profInfo-move-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.profInfo-add-img{
+    padding: 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    width: max-content;
+    gap: 16px;
+   
+}
+.profInfo-add-img p {
+    font-weight: 500;
+font-size: 16px;
+color: #232962;
+
+}
+
+.profInfo-add-txt{
+    display: flex;
+    gap: 9px;
+    
+}
+
+.profInfo-btn{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 70px;
+    margin-bottom: 89px;
+    margin-right: 60px;
+}
+.next-btn{
+    width: 189px;
+    height: 42px;
+    background-color: #0088FF;
+    color: #FCF8F8;
+    border: none;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .profInfo-move-img {
+        display: none;
+    }
+    .profInfo-move-txt {
+        padding: 20px; /* Уменьшаем отступы с 56px */
+        text-align: left;
+    }
+
+    .profInfo-move-txt h2 {
+        font-size: 24px; /* Уменьшаем размер для мобильных */
+        line-height: 1.2;
+    }
+
+    .profInfo-move-txt p {
+        font-size: 14px;
+        padding-top: 10px;
+    }
+
+    .profInfo-btn {
+        margin-top: 0px;
+        margin-right: 0;
+        padding: 0 20px;
+    }
+
+    .next-btn {
+        width: 100%; /* Кнопка на всю ширину */
+    }
+}

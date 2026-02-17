@@ -1,0 +1,253 @@
+/* Внешний фон всей страницы */
+.profil-page {
+   font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px; /* Отступы сверху и сбоку для мобилок */
+}
+
+/* Центральный контейнер, который ограничивает ширину контента */
+.profil-content {
+    max-width: 1200px; 
+    margin: 0 auto; /* Центрирует блок по горизонтали */
+}
+
+/* Секция с приветствием и кнопкой */
+.hi-user-section {
+    display: flex;
+    justify-content: space-between; /* Текст слева, кнопка справа */
+    align-items: center;
+    margin-bottom: 40px; /* Отступ до синего блока */
+}
+
+.hi-user-section h2 {
+    color: #232962;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+
+.hi-user-txt{
+    display: flex;
+    gap: 17px;
+    flex-direction: row;
+    align-items: center;
+}
+.hi-img{
+    width: 32px;
+    height: 32px;
+    
+}
+
+
+.create-cv-btn {
+    background-color: #3C94F8;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.cv-list-cards{
+    display: flex;
+    gap: 35px;
+}
+
+
+
+.cv-list-container {
+    background-color: #eff4ff; /* Светло-голубой фон блока */
+    border-radius: 25px;
+    padding: 101px 75px; /* Внутренние отступы блока */
+    min-height: 400px;
+}
+
+
+.cv-list-container h3 {
+    color: #232962;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.cv-list-head{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cv-list-str{
+    width: 330px;
+    height: 280px;
+    background-color: white;
+    margin-top: 36px;
+    /* margin-left: 122px; */
+    border-radius: 20px;
+    padding: 26px 39px 26px 39px;
+    border: 0.5 solid #D7D7D7;
+
+
+
+      display: flex;
+    flex-direction: column;
+    gap: 54px;
+}
+
+
+
+
+.cv-list-head h4{
+    color: #232962;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 28px;
+}
+
+.cv-list-head p{
+    color: #232962;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.cv-list-btn{
+    display: flex;
+    gap: 30px;
+   
+}
+
+.cv-redac-btn{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    border: 0.5px solid #232962;
+    border-radius: 5px;
+    padding: 10px;
+}
+.cv-redac-btn p {
+   font-size: 14px;
+   font-weight: 600;
+   color: #232962;
+    
+}
+.redac-icon{
+    width: 16px;
+    height: 16px;
+}
+
+
+
+.cv-redac-btn-2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    
+    padding: 10px;
+}
+.cv-redac-btn-2 p {
+   font-size: 14px;
+   font-weight: 600;
+   color: #232962;
+    
+}
+.redac-icon{
+    width: 16px;
+    height: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    /* 1. Общие настройки страницы */
+    .profil-page {
+        padding: 20px 16px; /* Уменьшаем отступы для маленьких экранов */
+    }
+
+    /* 2. Секция приветствия: заголовок сверху, кнопка снизу */
+    .hi-user-section {
+        /* flex-direction: column;  */
+        align-items: flex-start; /* Прижимаем к левому краю */
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    /* Делаем кнопку во всю ширину или выравниваем по правому краю как на скрине */
+    .create-cv-btn {
+        width: 100px;
+        height: 33px;
+        align-self: flex-end; /* Кнопка уходит вправо */
+        padding: 10px 10px;
+        font-size: 12px;
+    }
+
+    .hi-user-section h2 {
+        font-size: 16px; /* Уменьшаем шрифт приветствия */
+    }
+.hi-img {
+    width: 24px;
+    height: 24px;
+}
+    /* 3. Контейнер списка CV */
+    .cv-list-container {
+        padding: 30px 15px; /* Убираем огромные десктопные отступы (101px 75px) */
+        border-radius: 15px;
+        background-color: white;
+    }
+    .cv-list-container h3{
+        display: none;
+    }
+
+    /* 4. Сетка карточек: выстраиваем в одну колонку */
+    .cv-list-cards {
+        flex-direction: column;
+        align-items: center; /* Центрируем карточки */
+        gap: 20px;
+        width: 100%;
+    }
+
+    /* 5. Настройка самой карточки CV */
+    .cv-list-str {
+        width: 100% !important; /* Карточка занимает всю ширину контейнера */
+        max-width: 350px; /* Но не становится слишком огромной */
+        height: auto; /* Высота подстраивается под контент */
+        padding: 20px;
+        margin: 0 auto;
+        gap: 30px; /* Уменьшаем разрыв между текстом и кнопками */
+        background-color: #eff4ff;
+    }
+
+    /* 6. Кнопки внутри карточки */
+    .cv-list-btn {
+        flex-direction: row; /* Оставляем в ряд или меняем на column, если тесно */
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .cv-redac-btn, .cv-redac-btn-2 {
+        padding: 8px 12px;
+        flex: 1; /* Кнопки делят место поровну */
+        justify-content: center;
+    }
+
+    .cv-redac-btn p, .cv-redac-btn-2 p {
+        font-size: 12px; /* Чуть уменьшаем текст на кнопках */
+    }
+}

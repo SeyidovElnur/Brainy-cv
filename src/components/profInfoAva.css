@@ -1,0 +1,164 @@
+
+
+
+
+.profInfoAva-container{
+    display: flex;
+    align-items: center;
+}
+
+.profInfo-add-img{
+    display: flex;
+    flex-direction: column;
+    gap: 124px;
+}
+.profInfo-add-icon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+
+
+.proInfo-name{
+    display: flex;
+    gap: 32px;
+}
+
+
+
+
+.profInfo-inputs{
+    padding: 56px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 5px;
+    flex-grow: 1; 
+    
+}
+
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.form-group label {
+    width: 300px;
+    color: #232962;
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+
+
+
+
+
+
+.form-group input {
+    width: 300px;
+    height: 43px;
+    border: 1px solid #232962;
+    border-radius: 4px;
+    
+}
+.form-group select {
+    width: 300px;
+    height: 43px;
+    border: 1px solid #232962;
+    border-radius: 4px;
+    
+}
+
+
+
+
+.last-proInfo-grid{
+    display: flex;
+    width: max-content;
+    justify-content: space-around;
+    align-items: center;
+    gap: 22px;
+    padding: 56px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .circle-foto{
+        width: 87px;
+        height: 64px;
+    }
+    .profInfoAva-container {
+        flex-direction: column; /* Складываем аватар и поля вертикально */
+        align-items: stretch;
+        padding: 0 20px;
+    }
+
+    .profInfo-add-img {
+        gap: 30px; /* Уменьшаем гигантский разрыв 124px */
+        padding: 20px 0;
+        align-items: flex-start; /* Выравниваем по левому краю как в макете */
+    }
+
+    .profInfo-add-icon {
+        flex-direction: row; /* Аватар и текст в ряд на мобилке */
+        gap: 15px;
+        align-items: center;
+    }
+    .addInfo-icon{
+        display: none;
+    }
+
+    .proInfo-name {
+        flex-direction: column; /* Колонки инпутов превращаются в одну */
+        gap: 0;
+    }
+
+    .profInfo-inputs {
+        padding: 0;
+        gap: 20px; /* Расстояние между полями */
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .form-group input{
+        width: 358px !important;
+        height: 44px !important;
+    }
+    
+    .form-group select {
+        width: 358px;
+        height: 44px;
+        box-sizing: border-box;
+    }
+
+    /* Исправление порядка: в мобильном макете "Yaşadığınız şəhər" 
+       идет после "Vətəndaşlıq", поэтому убираем лишние отступы */
+    .profInfo-add-img > .form-group {
+        order: 10; /* Сдвигаем селект города вниз, если он внутри контейнера аватара */
+    }
+}

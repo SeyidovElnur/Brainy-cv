@@ -1,0 +1,152 @@
+
+/* ================================================= */
+/* 1. Основной контейнер (.cv-img) = Баннер */
+/* ================================================= */
+.cv-img {
+    /* Размеры и расположение */
+    font-family: 'Poppins', sans-serif;
+    /* width: 100%; */
+    width: 1228px;
+    height: 486px;
+    border-radius: 15px;
+    margin: 50px auto; /* Центрируем по горизонтали */
+    overflow: hidden; /* Важно для скругления углов с фоном */
+
+    /* Установка фона (Вместо тега <img>) */
+    background-image: url('../src/img/7e13c3c5809fd0126813127e59d3bbe277501af7 (1).jpg');
+    background-size: cover;
+    background-position: center;
+
+    /* Настройка для позиционирования оверлея и центрирования контента */
+    position: relative;
+    display: flex;
+    justify-content: center; /* Центрирование контента по горизонтали */
+    align-items: center;     /* Центрирование контента по вертикали */
+    
+    color: white; /* Цвет текста */
+    text-align: center;
+}
+
+/* ================================================= */
+/* 2. Оверлей (Черный слой) */
+/* ================================================= */
+/* Исправленный селектор: Убедитесь, что нет пробела: .cv-img::before */
+.cv-img::before { 
+    content: ''; 
+    
+    /* Растягивает элемент на всю площадь родителя (.cv-img) */
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    
+    /* Задает цвет и прозрачность */
+    /* Вы можете использовать rgba(0, 0, 0, 0.5) для чисто черного */
+    background: rgba(35, 32, 32, 0.5); /* Ваш текущий цвет */
+    
+    z-index: 1; /* Оверлей НАД фоном */
+}
+
+/* ================================================= */
+/* 3. Контент (Текст и Кнопка) */
+/* ================================================= */
+.content-wrapper {
+    position: relative; 
+    z-index: 2; /* Контент ПОВЕРХ оверлея */
+
+    /* Flow Vertical и Gap 10px */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px; /* Расстояние между H1, P и Button */
+
+    /* Здесь добавьте padding, который вы хотели использовать */
+    padding: 132px 10px; 
+    max-width: 800px;
+}
+
+/* ... Стили для .banner-title, .banner-description, .banner-button ... */
+.banner-title {
+    font-size: 38px; 
+    font-weight: 600; 
+    margin: 0;
+}
+.banner-description {
+    font-size: 15px; 
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.banner-button {
+    background-color: #4A90E2; 
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+
+.content-wrapper {
+    position: relative; 
+    z-index: 2; /* Контент ПОВЕРХ оверлея */
+
+    /* Flow Vertical и Gap 10px */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px; /* Расстояние между H1, P и Button */
+
+    /* Здесь добавьте padding, который вы хотели использовать */
+    padding: 132px 10px; 
+    max-width: 800px;
+}
+
+
+    .cv-img {
+        height: 209px; /* Уменьшаем высоту баннера на мобильном */
+        margin: 20px auto 0px auto;
+        width: 398px; /* На мобилках на всю ширину */
+        border-radius: 0; /* Опционально: убираем скругление на узких экранах */
+    }
+
+    .banner-title {
+        font-size: 20px; /* Уменьшаем шрифт заголовка */
+    }
+
+    .banner-description {
+        font-size: 12px; /* Уменьшаем описание */
+        line-height: 1.4;
+    }
+
+    .content-wrapper {
+        padding: 15px;
+    }
+
+
+
+
+
+
+    .banner-button {
+    background-color: #4A90E2; 
+    color: white;
+    padding: 10px 32px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+}

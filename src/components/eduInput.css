@@ -1,0 +1,131 @@
+
+
+.your-education{
+    display: flex;
+    gap: 255px;
+    justify-content: center;
+    align-items: center;
+    align-items: flex-start;
+
+}
+
+.form-group label {
+    width: 300px;
+    color: #232962;
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+
+.education-inputs{
+    padding: 56px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    
+}
+
+
+
+
+
+
+
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.form-group label {
+    width: 300px; 
+    
+    
+}
+
+
+
+
+
+
+.form-group input {
+    width: 300px;
+    height: 43px;
+    border: 1px solid #232962;
+    border-radius: 4px;
+    
+}
+
+
+
+
+
+.form-group button {
+    width: 300px;
+    height: 43px;
+    border: none;
+    border-radius: 4px;
+    background-color: #3C94F8;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .eduInput-container {
+        padding: 0 20px;
+    }
+
+    .your-education {
+        flex-direction: column; /* Колонки в один ряд */
+        gap: 0; /* Убираем 255px */
+    }
+
+    .education-inputs {
+        padding: 0;
+        width: 100%;
+        gap: 20px; /* Расстояние между полями ввода */
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        width: 100%;
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .form-group input {
+        width: 100%; /* Инпуты на всю ширину мобильного экрана */
+        box-sizing: border-box;
+    }
+
+    /* Ссылка/кнопка "+ Təhsil əlavə edin" */
+    .form-group button {
+        width: auto;
+        background: none;
+        color: #3C94F8;
+        padding: 0;
+        text-align: left;
+        justify-content: flex-start;
+        font-weight: 500;
+        height: auto;
+    }
+}

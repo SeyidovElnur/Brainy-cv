@@ -1,0 +1,452 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-footer {
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    margin-top: 233px;
+}
+
+/* 1. Стили для основной секции футера (светлая часть) */
+.footer-container {
+   /* max-width: 1447px;  */
+    margin: 0 auto; 
+    
+    /* Вертикальные отступы: увеличено, чтобы получить высоту, близкую к 370px */
+    padding-top: 60px; /* Отступ сверху */
+    padding-bottom: 23px; /* Отступ снизу */
+    
+    /* Горизонтальный отступ, который обеспечивает расположение, близкое к Left: 146px */
+    padding-left: 146px; 
+    padding-right: 146px; 
+    
+    background-color: #E9EFFD; 
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    color: #232962; 
+
+
+
+    align-items: stretch;
+}
+
+
+.footer-link{
+    padding-bottom: 73px;
+    
+}
+
+.footer-link a {
+    /* *** Убираем подчеркивание *** */
+    text-decoration: none; 
+    
+    /* *** Задаем цвет *** */
+    /* Используем цвет основного текста футера, например, темно-синий: */
+    color: #232962; 
+    
+    /* Добавляем плавный переход для эффекта наведения */
+    transition: color 0.2s ease-in-out;
+}
+
+/* 2. Стили при наведении (hover) */
+.footer-link a:hover {
+    /* Цвет, который будет появляться при наведении мыши */
+    color: #007bff; /* Пример: ярко-синий */
+    
+    /* Можно вернуть легкое подчеркивание при наведении */
+    /* text-decoration: underline; */
+}
+
+.footer-contact{
+    display: flex;
+    flex-direction: column;
+   
+    
+}
+
+.footer-link ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-link ul li {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 400; /* Regular */
+    text-decoration: none;
+}
+
+.footer-link ul li a, 
+.footer-contact-column p {
+    color: #29345D;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-about{
+    padding-bottom: 13px;
+}
+
+
+
+
+
+
+.footer-social-column{
+    align-self: flex-end; 
+    
+    /* Выравниваем содержимое по правому краю колонки */
+    width: auto; 
+    text-align: right; 
+    
+    /* Может потребоваться небольшой margin-left, чтобы отодвинуть от контактов */
+    margin-left: 20px;
+}
+
+.footer-social {
+    /* Это ключевой момент: margin-top: auto прижимает элемент к низу 
+       его родительского flex-контейнера (.footer-contact).
+    */
+    margin-top: auto; 
+    margin-left: 100px;
+    
+    /* Добавляем отступ сверху, если соц. сети не должны быть прямо под контактами */
+    padding-top: 30px; 
+    
+    /* Соц. сети должны быть выровнены по правому краю (внутри своей колонки) */
+    align-self: flex-end; 
+    display: flex; /* Сделать flex, чтобы p и social-icons были рядом */
+    align-items: center; /* Выровнять текст и иконки по центру вертикали */
+
+
+
+    display: flex;
+    justify-content: flex-end; /* Если нужно прижать к правому краю внутри колонки */
+    
+}
+
+.footer-social p {
+    /* Текст "Bizi izləyin:" */
+    font-size: 14px;
+    font-weight: 400;
+    margin-right: 21px; /* Расстояние между текстом и первой иконкой */
+    margin-bottom: 0; /* Убираем margin-bottom, так как display: flex */
+    color: #232962;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+}
+
+.social-icons i {
+    font-size: 22px;
+    margin-left: 12px; 
+    color: #232962;
+}
+
+
+
+.footer-copyright {
+    background-color: #232962; 
+   
+
+
+
+
+    color: white;
+   
+    padding: 7px;
+    text-align: center;
+    
+    
+    font-size: 14px;
+    font-weight: 400; 
+ 
+    width: 100%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer-res-link {
+    display: none !important;
+}
+
+.foot-line {
+    display: none ;
+}
+
+
+/* Мобильная адаптивность */
+@media (max-width: 768px) {
+
+
+
+
+.footer-res-link {
+        /* Перезаписываем display, чтобы блок стал видимым */
+        display: block !important; 
+        
+        /* Дополнительные стили как на вашем макете */
+        text-align: center;
+        width: 100%;
+        margin-top: 20px;
+        
+        
+    }
+
+
+
+
+/* Внутри @media (max-width: 768px) */
+
+.footer-res-link ul li {
+    margin-bottom: 12px; /* Настройте это значение (например, 15px или 25px) */
+}
+
+/* Чтобы у последнего пункта не было лишнего отступа снизу */
+.footer-res-link ul li:last-child {
+    margin-bottom: 0;
+}
+
+    
+   
+    .footer-link {
+        display: none !important;
+    }
+
+.footer-res-link ul {
+        list-style-type: none; /* Убирает точки */
+        padding: 0;
+    }
+    .footer-res-link a {
+        text-decoration: none !important; /* Убирает нижнюю линию */
+        color: #232962; /* Цвет ссылок */
+    }
+
+
+    .footer-link .footer-about, 
+    .footer-link ul {
+        display: none;
+        
+    }
+    .main-footer {
+        margin-top: 50px; /* Уменьшаем гигантский отступ сверху */
+    }
+
+
+
+
+
+    .footer-container {
+        flex-direction: column; /* Выстраиваем блоки в столбик */
+        align-items: center;    /* Центрируем содержимое */
+        text-align: center;     /* Центрируем текст */
+        padding-left: 20px;     /* Уменьшаем боковые отступы */
+        padding-right: 20px;
+        padding-top: 126px;
+        background-color: #FFFFFF;
+    }
+.foot-line{
+display: flex;
+         justify-content: center;
+         align-items: center;
+         margin-bottom: 41px;
+}
+    .line{
+         border-top: 1px solid #23296244;
+         width: 356px;
+         
+    }
+
+
+    
+
+    .footer-link, 
+    .footer-contact, 
+    .footer-social-column {
+        width: 100%;
+        margin-left: 0 !important; /* Сбрасываем десктопные отступы */
+        padding-bottom: 30px;
+    }
+
+    .footer-link ul li {
+        justify-content: center; /* Центрируем ссылки меню */
+    }
+
+    .footer-social {
+        flex-direction: column; /* Текст "Sosial..." над иконками */
+        align-self: center;
+        margin-left: 0;
+        padding-top: 20px;
+        border-top: 1px solid #23296244; /* Тонкая линия как на макете */
+        width: 80%; /* Ограничиваем ширину линии */
+    }
+
+    .footer-social p {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .social-icons i {
+        margin: 0 10px; /* Равномерные отступы между иконками */
+    }
+
+.mob-res-contact{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+.mob-res-contact h3{
+    margin-top: 35px;
+}
+
+
+
+.footer-res-phone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    
+}
+
+
+
+
+.footer-res-mail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 39px;
+}
+
+
+
+.footer-copyright {
+    background-color: white; /* Темно-синий фон */
+  
+
+
+
+
+    color: #232962;
+    
+
+    padding: 7px;
+    text-align: center;
+    
+    /* Стили текста */
+    font-size: 14px;
+    font-weight: 400; /* Regular */
+    
+    width: 100%;
+    
+}
+
+@media (max-width: 768px) {
+    .footer-copyright p {
+        visibility: hidden; /* Прячем основной текст */
+        position: relative;
+    }
+
+    .footer-copyright p::after {
+        content: "© Copyright | 2025 İt Brains"; /* Новый текст */
+        visibility: visible;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+    }
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 2. МОБИЛЬНЫЙ РАЗМЕР (до 768px) — Показываем футер */
+@media (max-width: 768px) {
+    .main-footer {
+        display: block !important; /* Делаем видимым */
+        margin-top: 40px;
+    }
+
+    /* Убедимся, что контейнер внутри тоже виден и настроен под мобилку */
+    .footer-container {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        background-color: #FFFFFF; /* Белый фон для мобилок */
+        padding: 40px 20px;
+    }
+
+    /* Скрываем десктопные ссылки, оставляем только мобильные */
+    .footer-link, 
+    .footer-contact {
+        display: none !important;
+    }
+
+    .footer-res-link, 
+    .foot-line {
+        display: block !important;
+    }
+
+    .footer-copyright {
+        background-color: #ffffff !important;
+        color: #232962 !important;
+    }
+}

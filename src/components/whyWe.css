@@ -1,0 +1,252 @@
+.why-we{
+font-family: 'Poppins', sans-serif;
+    width: 100%;
+}
+
+.why-we-container{
+    margin: 0 auto;
+
+}
+
+
+
+.why-we-head{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 47px;
+    
+
+
+}
+
+.why-we-head h2{
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: 0.2px;
+    color: #232962;
+}
+
+.why-we-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 50px 10%;      */
+  flex-wrap: wrap;
+    gap: 29px; 
+    
+  
+}
+.why-card-str{
+    width: 380px;
+    height: 380px;
+    background-color: #EFF4FF;
+    margin-top: 142px;
+    /* margin-left: 122px; */
+    border-radius: 10px;
+    padding: 26px 39px 26px 39px;
+    
+}
+
+
+.why-card-str-2{
+    width: 380px;
+    height: 380px;
+    background-color: #EFF4FF;
+    margin-top: 94px;
+    margin-bottom: 73px;
+    /* margin-left: 122px; */
+    border-radius: 10px;
+    padding: 26px 39px 26px 39px;
+    
+}
+
+
+
+.card-img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 29px;
+}
+
+
+
+.why-card-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    /* width: 272px;
+    height: 34px; */
+}
+
+
+.why-card-txt h2{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #232962;
+    font-style: normal;
+}
+
+.why-card-txt p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #232962;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .why-we-container {
+        padding: 0 10px; /* Уменьшаем боковые отступы контейнера */
+    }
+
+
+    .why-we-head{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0px;
+    
+
+
+}
+
+    .why-we-head h2 {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 37px;
+    }
+
+    .why-we-cards {
+        display: flex;
+        flex-direction: row; /* Оставляем в ряд */
+        flex-wrap: wrap;     /* Позволяем перенос на новую строку */
+        justify-content: center;
+        gap: 10px;           /* Маленький зазор между карточками */
+    }
+
+    .why-card-str, 
+    .why-card-str-2 {
+        /* Вычисляем ширину: (100% / 2) - зазор */
+        width: calc(50% - 10px); 
+        
+        /* Сбрасываем десктопную высоту и огромные отступы */
+        width: 172px;
+        height: 172px; 
+        /* min-height: 250px;  */
+        margin: 0 !important; 
+        
+        padding: 15px;
+        border-radius: 5px;
+        box-sizing: border-box;
+
+
+        
+
+
+    }
+
+
+.card-photo{
+    width: 42px;
+    height: 42px;
+}
+
+    .card-img {
+        width: 40px;
+        /* height: 40px; */
+        margin-bottom: -16px;
+    }
+
+    .why-card-txt {
+        gap: 8px;
+    }
+
+    .why-card-txt h2 {
+        font-weight: 500;
+        font-size: 11px; 
+        line-height: 140%;
+        letter-spacing: 0.2px;
+    }
+
+    .why-card-txt p {
+        font-weight: 400;
+        font-size: 10px; 
+        line-height: 13px;
+        letter-spacing: 0.2px;
+    }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .why-we-head {
+        padding-top: 0 !important; /* Принудительно убираем отступ */
+    }
+    
+    .why-we-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .why-card-str, .why-card-str-2 {
+        width: calc(50% - 10px) !important; /* Строго по 2 в ряд */
+        margin: 0 !important; /* Убираем десктопные margin-top */
+        height: auto;
+    }
+}

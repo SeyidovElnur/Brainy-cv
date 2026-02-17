@@ -1,0 +1,293 @@
+/* Используйте имя класса из вашего компонента Register */
+.register-container {
+    flex-grow: 1;           /* Занимает всё свободное место справа */
+    display: flex;
+    flex-direction: column; /* Элементы (заголовок, форма) идут друг под другом */
+    
+    /* ЦЕНТРИРОВАНИЕ */
+    justify-content: center; /* Центр по вертикали */
+    align-items: center;     /* Центр по горизонтали */
+    
+    padding: 0 60px;
+    color: #232962;            /* Темный цвет текста */
+    text-align: center;     /* Чтобы текст внутри заголовков тоже был по центру */
+    
+
+}
+.reg-head-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.reg-head-txt p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #00000099;
+    margin-bottom: 31px;
+}
+.register-container h2{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+/* .register-container p{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #00000099;
+    
+} */
+/* Если вы хотите, чтобы текст внутри формы был прижат к левому краю, 
+но сама форма стояла по центру: */
+
+
+
+.reg-holders{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+
+
+.sign-form {
+    width: 100%;
+    max-width: 360px;       /* Ограничиваем ширину формы */
+    text-align: left;       /* Текст внутри формы (label) будет слева */
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+}
+
+
+
+
+
+
+.register-input {
+    /* Размеры (Width / Height) */
+    width: 358px;
+    height: 42px;
+    
+    /* Отступы (Padding) */
+    padding: 13px 14px; /* Сверху/снизу 13px, слева/справа 14px */
+    
+    /* Скругление и рамка (Radius / Border) */
+    border-radius: 5px;
+    border: 0.71px solid #676262; /* Цвет рамки обычно серый, если не указано иное */
+    
+    /* Внутренние настройки */
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Расстояние между текстом и возможной иконкой внутри */
+    
+    /* Чтобы padding не увеличивал итоговую ширину */
+    box-sizing: border-box; 
+    
+    /* Убираем стандартные стили браузера */
+    outline: none;
+    background: transparent;
+}
+
+.under-pass{
+    display: flex;
+    justify-content: space-between;
+}
+
+.checkbox{
+display: flex;
+gap: 4px;
+align-items: center;
+}
+
+.checkbox p {
+    font-size: 12px;
+    font-weight: 400;
+    color: #333333;
+    line-height: 16px;
+}
+
+.fogot-pass{
+    text-decoration: none;
+
+    /* Устанавливаем цвет (например, серый или синий из вашего градиента) */
+    color: #4E51FE; 
+
+    /* Шрифт и размер, если нужно подкорректировать */
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    
+}
+
+.reg-enter-side{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    
+}
+
+.reg-enter-btn{
+    width: 357px;
+    height: 42px;
+    background-color: #3C94F8;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.reg-enter-txt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reg-enter-txt p {
+    font-weight: 400;
+    font-size: 14px;
+    color: black;
+
+}
+.reg-enter-txt a {
+    font-weight: 400;
+    font-size: 14px;
+    color: #0077BC;
+
+}
+
+
+
+
+
+
+
+
+
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.register-input {
+    width: 100%;
+    padding-right: 40px; 
+    box-sizing: border-box;
+}
+
+.input-container img {
+    position: absolute;
+    right: 10px; 
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    width: 12px;
+    
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    /* 1. Прячем логотип и центрируем общую панель */
+    .signIn-panel {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        /* min-height: 100vh; */
+        /* padding: 20px; */
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+    }
+
+   
+
+    /* 2. Центрируем контейнер регистрации */
+    .register-container {
+        width: 100%;
+        max-width: 400px; /* Ограничиваем, чтобы на планшетах не была слишком широкой */
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0px 16px !important;
+    }
+
+    /* 3. Заголовок и текст по центру */
+    .reg-head-txt {
+        text-align: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    
+
+    /* 4. Форма и её элементы на всю ширину */
+    .sign-form {
+        width: 100%;
+        max-width: 100%; /* Убираем десктопное ограничение */
+        align-items: center; /* Центрирует вложенные div */
+    }
+
+    .reg-holders {
+        width: 100%;
+    }
+
+    /* Убираем фиксированные 358px и ставим 100% */
+    .register-input {
+        width: 100%; 
+        box-sizing: border-box; /* Важно, чтобы padding не расширял инпут */
+    }
+
+    /* Контейнер для пароля тоже на всю ширину */
+    .input-container {
+        width: 100%;
+    }
+
+    /* Кнопка на всю ширину */
+    .reg-enter-btn {
+        width: 358px;
+        max-width: 100%;
+    }
+
+    /* Блок "Запомнить" и "Забыл пароль" */
+    .under-pass {
+        width: 100%;
+        font-size: 11px; /* Чуть уменьшим для мобильных */
+    }
+
+    /* Нижний текст (ссылка на регистрацию) */
+    .reg-enter-side {
+        width: 100%;
+        align-items: center;
+    }
+
+
+
+
+
+.signIn-panel img {
+        display: none; /* Прячет всё */
+    }
+
+    .input-container img {
+        display: block !important; /* Насильно возвращает глаз */
+        width: 16px; /* Сделайте чуть крупнее, 12px очень мало для мобилки */
+        height: 11px;
+    }
+
+
+
+
+
+
+    
+}

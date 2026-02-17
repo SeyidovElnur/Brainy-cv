@@ -1,0 +1,112 @@
+.education-page {
+   font-family: 'Poppins', sans-serif;
+    
+}
+
+
+.education-container {
+    max-width: 1440px; 
+    margin: 0 auto;
+}
+
+.education-move-txt {
+padding: 56px;
+}
+.education-move-txt h2 {
+font-weight: 500;
+font-size: 36px;
+color: #232962;
+line-height: 44px;
+}
+.education-move-txt p {
+font-weight: 400;
+font-size: 16px;
+color: #232962;
+/* line-height: 24%; */
+padding-top: 21px;
+}
+
+
+.education-move-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
+
+
+.edu-btns{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 70px;
+    margin-bottom: 89px;
+    margin-right: 60px;
+    gap: 32px;
+}
+.back-btn{
+    width: 189px;
+    height: 42px;
+    background-color: white;
+    color: #232962;
+    border: 1 px solid #232962;
+    border-radius: 8px;
+}
+.next-btn{
+    width: 189px;
+    height: 42px;
+    background-color: #0088FF;
+    color: #FCF8F8;
+    border: none;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    /* Убираем картинку-степпер */
+    .education-move-img {
+        display: none;
+    }
+
+    .education-move-txt {
+        padding: 24px 20px; /* Уменьшаем гигантские отступы */
+    }
+
+    .education-move-txt h2 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .education-move-txt p {
+        font-size: 14px;
+        padding-top: 12px;
+    }
+
+    /* Кнопки внизу */
+    .edu-btns {
+        justify-content: space-between;
+        margin: 40px 20px 60px 20px; /* Убираем фиксированный margin-right: 60px */
+        gap: 16px;
+    }
+
+    .back-btn, .next-btn {
+        width: 100%; /* Кнопки делят ширину или встают в ряд */
+        height: 45px;
+        font-size: 14px;
+    }
+}

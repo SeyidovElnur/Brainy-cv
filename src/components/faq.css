@@ -1,0 +1,159 @@
+.faq{
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+}
+.faq-container{
+    margin: 0 auto;
+
+}
+
+.faq-head{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 113px;
+    
+
+
+}
+
+.faq-head h2{
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #232962;
+}
+
+.faq-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  flex-wrap: wrap;
+  margin-top: 142px;
+}
+
+
+
+.faq-str{
+    width: 1200px;
+    height: 87px;
+    background-color: #EFF4FF;
+    /* margin-top: 142px; */
+    /* margin-left: 122px; */
+    border-radius: 16px;
+    padding: 28px 32px 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.faq-txt h3{
+font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+    color: #232962;
+    font-style: normal;
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .faq-container {
+        padding: 0 15px; /* Уменьшаем боковые отступы контейнера */
+        margin-top: 77px;
+    }
+
+
+.faq-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+  flex-wrap: wrap;
+  margin-top: 0px;
+}
+
+.faq-head{
+    
+    width: 360px;
+    height: 28px;
+    background-color: #E9EFFD;
+    /* margin-top: 142px; */
+    /* margin-left: 122px; */
+    border-radius: 20px 20px 0 0;
+    padding: 45px 32px 28px 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.faq-head h2{
+font-weight: 500;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #232962;
+}
+
+.str-radius-up{
+    width: 1200px;
+    height: 87px;
+    background-color: #E9EFFD;
+    /* margin-top: 142px; */
+    /* margin-left: 122px; */
+    border-radius: 20px 20px 0 0;
+    padding: 28px 32px 28px 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+.str-radius-row{
+    width: 1200px;
+    height: 87px;
+    background-color: #E9EFFD;
+    /* margin-top: 142px; */
+    /* margin-left: 122px; */
+    border-radius: 0;
+    padding: 28px 32px 28px 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.str-radius-down{
+    width: 1200px;
+    height: 87px;
+    background-color: #E9EFFD;
+    /* margin-top: 142px; */
+    /* margin-left: 122px; */
+    border-radius: 0 0 20px 20px;
+    padding: 28px 32px 78px 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+    .faq-txt h3{
+font-weight: 500;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #232962;
+    font-style: normal;
+}
+
+.faq-img{
+    width: 24px;
+    height: 24px;
+}
+
+}

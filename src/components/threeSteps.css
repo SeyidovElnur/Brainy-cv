@@ -1,0 +1,179 @@
+.create-cv{
+font-family: 'Poppins', sans-serif;
+    width: 100%;
+}
+
+
+
+.create-container{
+margin: 0 auto; 
+    
+    
+    /* padding-top: 50px;  */
+    /* padding-bottom: 53px; */
+    
+   
+    padding-left: 146px; 
+    padding-right: 146px; 
+    padding-bottom: 59px;
+    
+    background-color: #EFF4FF; 
+    display: flex;
+    /* justify-content: space-between;
+    flex-wrap: wrap;  */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* color: #b9ddb0;  */
+
+    gap: 49px;
+
+    align-items: stretch;
+    margin-bottom: 56px;
+}
+
+.three-step-name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 46px;
+    padding-bottom: 53px;
+    
+}
+
+.three-step-name h2{
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #232962;
+}
+
+.register-cv{
+    background-color: white;
+    /* width: 966px;
+    height: 134px; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    border: 0.5px solid #CDCDCD;
+    border-radius: 10px;
+}
+
+.first-section{
+width: 966px;
+    height: 134px; 
+    display: flex;
+}
+
+.register-img{
+    width: 56px;
+    height: 56px;
+    margin: 39px 36px 39px 28px;
+}
+
+.register-txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.register-txt-1{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 26px;
+    color: #232962;
+}
+.register-txt-2{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #232962;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- МОБИЛЬНАЯ ВЕРСИЯ (Media Query) --- */
+@media (max-width: 768px) {
+    .create-container {
+        /* Убираем огромные отступы по бокам */
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 40px;
+        gap: 20px; /* Уменьшаем расстояние между карточками */
+    }
+
+    .three-step-name h2 {
+        font-size: 20px; /* Уменьшаем заголовок */
+    }
+
+    .first-section {
+        width: 358px;
+        height: 70px; 
+        min-height: auto;
+        /* padding: 15px 0; */
+    }
+
+    .register-img {
+        width: 37px; /* Немного уменьшаем иконку */
+        height: 37px;
+        margin: 20px 15px 20px 15px;
+    }
+
+    .register-txt-1 {
+        font-size: 12px; /* Заголовок шага чуть меньше */
+        line-height: 26px;
+    }
+
+    .register-txt-2 {
+        font-size: 10px; /* Текст описания меньше */
+        line-height: 13px;
+        /* margin-top: 5px; */
+    }
+}

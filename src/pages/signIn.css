@@ -1,0 +1,49 @@
+.signIn-panel {
+    font-family: 'Poppins', sans-serif;
+    width: 1240px;
+    height: 562px;
+    border-radius: 25px;
+    margin: 50px auto;
+    overflow: hidden;
+    position: relative;
+    
+    /* ИЗМЕНЕНИЕ 1: Flexbox для разделения на лево и право */
+    display: flex; 
+    flex-direction: row; /* Выстраиваем в ряд */
+    justify-content: flex-start; /* Начинаем от левого края */
+    align-items: stretch; /* Растягиваем блоки на всю высоту (562px) */
+
+    background-color: white; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    
+    /* УБИРАЕМ text-align: center, чтобы он не мешал форме */
+    text-align: left; 
+}
+
+
+
+/* ИЗМЕНЕНИЕ 4: Стили для правой части (регистрации) */
+.register.signIn {
+    flex-grow: 1; /* Занимает всё оставшееся место справа */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Центрирует форму по вертикали внутри белой части */
+    padding: 0 60px; /* Отступы от краев и от синей волны */
+    color: #333; /* Делаем текст темным, так как фон белый */
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .signIn-panel {
+        display: block; /* Отменяем флекс, если он был для десктопа */
+        padding: 20px;
+        box-shadow: none;
+    }
+
+    .signIn-panel img {
+        display: none; /* Скрываем картинку, как вы просили */
+    }
+}

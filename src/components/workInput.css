@@ -1,0 +1,147 @@
+.your-exprience{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 254px;
+    align-items: flex-start;
+    
+    margin-bottom: 100px;
+}
+.work-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    
+}
+
+.form-group label{
+    margin-bottom: 4px;
+}
+.charge input {
+    width: 300px;
+    height: 93px;
+    color: #232962;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+.download input{
+width: 300px;
+height: 174px;
+}
+
+
+
+
+
+
+
+
+.download {
+  width: 100%;
+  max-width: 400px; /* или по ширине макета */
+}
+
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #232962; /* цвет рамки как на фото */
+  border-radius: 8px;
+  padding: 40px 20px;
+  cursor: pointer;
+  background-color: #fff;
+ 
+}
+
+
+
+/* Скрываем стандартную кнопку "Выбрать файл" */
+.hidden-input {
+  display: none;
+}
+
+.upload-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.upload-icon {
+  width: 48px;
+  height: auto;
+  margin-bottom: 12px;
+  color: #3482c3; /* синий цвет с картинки */
+}
+
+.upload-text {
+  font-size: 16px;
+  color: #232962;
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+.recomend{
+    margin-top: 24px;
+}
+
+
+
+@media (max-width: 768px) {
+    .work-container {
+        padding: 0 20px;
+    }
+
+    .your-exprience {
+        flex-direction: column; /* Вертикальный стек */
+        gap: 0;
+        margin-bottom: 30px;
+    }
+
+    .work-inputs {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .form-group label {
+        font-size: 14px;
+        width: 100%;
+    }
+
+    .form-group input {
+        width: 100% !important; /* Перебиваем фиксированные 300px */
+        box-sizing: border-box;
+    }
+
+    /* Поле "Обязанности" (Textarea/Input) */
+    .charge input {
+        height: 120px; /* Увеличиваем высоту для текста */
+    }
+
+    /* Контейнер загрузки файла */
+    .upload-container {
+        width: 100%;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .upload-text {
+        font-size: 14px;
+    }
+
+    /* Кнопка "Добавить опыт" */
+    .work-inputs .form-group button {
+        background: none;
+        color: #3C94F8;
+        border: none;
+        text-align: left;
+        padding: 0;
+        width: auto;
+        font-weight: 500;
+        height: auto;
+    }
+}
